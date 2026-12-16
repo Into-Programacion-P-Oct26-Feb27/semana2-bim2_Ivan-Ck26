@@ -31,6 +31,10 @@ public class Ejemplo01 {
         
         // arreglo de tipo boleano
         boolean[] arreglo5 = new boolean[5];
+        
+        int tamanio = arreglo1.length;
+        // nos permite ver el tamaño del arrglo
+        System.out.printf("d\n",tamanio);
     }
 
 }
